@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<!-- 137-whiteboard.html - Author: Furkan Yavuz Genç - The drawing page -->
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Whiteboard</title>
+<style>
+    body { margin: 0; font-family: system-ui, sans-serif; background: #e9ecf2; color: #2b3040; }
+    header { display: flex; flex-wrap: wrap; gap: 16px; align-items: center; padding: 10px 16px; background: #fff; }
+    canvas { display: block; margin: 16px auto; background: #fff; border-radius: 8px;
+             box-shadow: 0 2px 10px #0002; touch-action: none; cursor: crosshair; }
+    #state { margin-left: auto; }
+</style>
+</head>
+<body>
+<header>
+    <strong>Whiteboard</strong>
+    <label>Color <input type="color" id="color" value="#2563eb"></label>
+    <label>Width <input type="range" id="width" min="1" max="40" value="4"></label>
+    <button id="clear">Clear</button>
+    <span id="state">Connecting...</span>
+</header>
+<canvas id="board"></canvas>
+<script>
+    const canvas = document.getElementById("board");
+    const pen = canvas.getContext("2d");
+    const color = document.getElementById("color");
+    const width = document.getElementById("width");
+    const state = document.getElementById("state");
+    let lines = [];
+    let socket;
+    let last = null;
+
+    // Positions go from 0 to 1, so the drawing fits windows of every size.
+    function draw(line) {
+        const [, lineColor, lineWidth, x1, y1, x2, y2] = line.split(" ");
+        pen.strokeStyle = lineColor;
+        pen.lineWidth = lineWidth * canvas.width / 1000;
+        pen.lineCap = "round";
+        pen.beginPath();
+        pen.moveTo(x1 * canvas.width, y1 * canvas.height);
+        pen.lineTo(x2 * canvas.width, y2 * canvas.height);
+        pen.stroke();
+    }
+
+    function resize() {
+        canvas.width = Math.min(window.innerWidth - 32, (window.innerHeight - 90) * 1.6);
+        canvas.height = canvas.width / 1.6;
+        lines.forEach(draw);
+    }
+
+    function clear() {
+        lines = [];
+        pen.clearRect(0, 0, canvas.width, canvas.height);
+    }
+
+    function connect() {
+        socket = new WebSocket("ws://" + location.host + "/socket");
+        // The server sends the complete drawing again.
+        socket.onopen = clear;
+        socket.onmessage = event => {
+            const text = event.data;
+            if (text.startsWith("line ")) {
+                lines.push(text);
+                draw(text);
+            } else if (text === "clear") {
+                clear();
+            } else if (text.startsWith("users ")) {
+                const count = text.substring(6);
+                state.textContent = count === "1" ? "Only you" : count + " people";
+            }
+        };
+        socket.onclose = () => {
+            state.textContent = "Connection lost, trying again...";
+            setTimeout(connect, 2000);
+        };
+    }
+
+    function send(text) {
+        if (socket.readyState === WebSocket.OPEN) {
+            socket.send(text);
+            return true;
+        }
+        return false;
+    }
+
+    function position(event) {
+        const area = canvas.getBoundingClientRect();
+        const limit = value => String(Number(Math.min(1, Math.max(0, value)).toFixed(4)));
+        return [limit((event.clientX - area.left) / area.width), limit((event.clientY - area.top) / area.height)];
+    }
+
+    function drawTo(event) {
+        const next = position(event);
+        const line = ["line", color.value, width.value, ...last, ...next].join(" ");
+        if (send(line)) {
+            lines.push(line);
+            draw(line);
+        }
+        last = next;
+    }
+
+    canvas.addEventListener("pointerdown", event => {
+        canvas.setPointerCapture(event.pointerId);
+        last = position(event);
+        // A click without a movement draws a point.
+        drawTo(event);
+    });
+    canvas.addEventListener("pointermove", event => last && drawTo(event));
+    canvas.addEventListener("pointerup", () => last = null);
+    canvas.addEventListener("pointercancel", () => last = null);
+    document.getElementById("clear").addEventListener("click", () => send("clear") && clear());
+    window.addEventListener("resize", resize);
+
+    resize();
+    connect();
+</script>
+</body>
+</html>

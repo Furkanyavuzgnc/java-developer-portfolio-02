@@ -106,6 +106,7 @@ and moves step by step from core Java to algorithms, concurrency, networking, se
 | 134 | [134-sudoku-dancing-links](134-sudoku-dancing-links/) | Solves Sudoku and generates puzzles with one solution | Expert | Exact cover, Algorithm X |
 | 135 | [135-mini-dependency-injection](135-mini-dependency-injection/) | A small Spring-like DI container | Expert | IoC, cycle detection |
 | 136 | [136-genetic-algorithm-tsp](136-genetic-algorithm-tsp/) | Solves the traveling salesman problem by evolution and draws it live | Expert | Genetic algorithms |
+| 137 | [137-websocket-whiteboard](137-websocket-whiteboard/) | A shared drawing board between browsers | Expert | WebSocket protocol, NIO |
 <!-- projects-end -->
 
 ---
