@@ -91,6 +91,7 @@ and moves step by step from core Java to algorithms, concurrency, networking, se
 | 119 | [119-string-search-benchmark](119-string-search-benchmark/) | Compares KMP, Boyer-Moore and Rabin-Karp | Advanced | Text search algorithms |
 | 120 | [120-spring-boot-file-storage-api](120-spring-boot-file-storage-api/) | An API for uploading, downloading and versioning files | Advanced | Multipart, safe file paths |
 | 121 | [121-bloom-filter-library](121-bloom-filter-library/) | Checks membership with little memory and measures the error rate | Advanced | Probabilistic data structures |
+| 122 | [122-external-merge-sort](122-external-merge-sort/) | Sorts files that do not fit into memory | Advanced | K-way merge, buffered I/O |
 <!-- projects-end -->
 
 ---
