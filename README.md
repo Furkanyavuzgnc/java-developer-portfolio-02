@@ -71,6 +71,7 @@ and moves step by step from core Java to algorithms, concurrency, networking, se
 | 099 | [099-elevator-simulator](099-elevator-simulator/) | Simulates several elevators sharing calls | Medium | Scheduling algorithms |
 | 100 | [100-spring-boot-task-api](100-spring-boot-task-api/) | A task API with validation and error handling | Medium | Spring Boot, REST, JPA |
 | 101 | [101-huffman-file-compressor](101-huffman-file-compressor/) | Compresses and restores files with Huffman coding | Advanced | Huffman tree, bit streams |
+| 102 | [102-encrypted-file-vault](102-encrypted-file-vault/) | Stores files in a password-encrypted vault | Advanced | AES-GCM, PBKDF2 |
 <!-- projects-end -->
 
 ---
