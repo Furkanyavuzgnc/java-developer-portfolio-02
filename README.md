@@ -97,6 +97,7 @@ and moves step by step from core Java to algorithms, concurrency, networking, se
 | 125 | [125-boids-flocking-simulation](125-boids-flocking-simulation/) | Animates flocking birds with adjustable rules | Advanced | Vectors, spatial grid |
 | 126 | [126-fork-join-image-filter](126-fork-join-image-filter/) | Applies blur and edge detection filters in parallel | Advanced | ForkJoinPool, convolution |
 | 127 | [127-markdown-to-html-converter](127-markdown-to-html-converter/) | Converts Markdown files to safe HTML | Advanced | Text parsing, HTML escaping |
+| 128 | [128-mini-test-framework](128-mini-test-framework/) | A small test framework with its own @Test annotation | Advanced | Reflection, how JUnit works |
 <!-- projects-end -->
 
 ---
