@@ -67,6 +67,7 @@ and moves step by step from core Java to algorithms, concurrency, networking, se
 | 095 | [095-localhost-port-scanner](095-localhost-port-scanner/) | Scans open ports on the local machine only | Medium | Virtual threads, timeouts |
 | 096 | [096-directory-sync-tool](096-directory-sync-tool/) | Compares two folders and syncs one way with a preview | Medium | FileVisitor, diffing |
 | 097 | [097-music-catalog-dao](097-music-catalog-dao/) | Stores artists, albums and tracks in related tables | Medium | DAO pattern, JOIN, foreign keys |
+| 098 | [098-game-2048-javafx](098-game-2048-javafx/) | The 2048 game with sliding animations | Medium | Separating game logic and UI |
 <!-- projects-end -->
 
 ---
