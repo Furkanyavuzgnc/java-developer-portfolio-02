@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>106 - URL Shortener</title>
+    <style>
+        body { font-family: system-ui, sans-serif; max-width: 640px; margin: 60px auto; padding: 0 16px; color: #223; }
+        form { display: flex; gap: 8px; }
+        input { flex: 1; padding: 10px; font-size: 16px; }
+        button { padding: 10px 18px; font-size: 16px; cursor: pointer; }
+        #result { margin-top: 24px; font-size: 18px; }
+    </style>
+</head>
+<body>
+<h1>URL Shortener</h1>
+<form id="form">
+    <input id="url" type="url" placeholder="https://example.com/a/very/long/address" required>
+    <button>Shorten</button>
+</form>
+<p id="result"></p>
+<script>
+    document.getElementById("form").addEventListener("submit", async event => {
+        event.preventDefault();
+        const result = document.getElementById("result");
+        const response = await fetch("/api/links", {
+            method: "POST",
+            headers: {"Content-Type": "application/json"},
+            body: JSON.stringify({url: document.getElementById("url").value})
+        });
+        const body = await response.json();
+
+        // textContent never interprets HTML, so foreign text is harmless.
+        if (response.ok) {
+            const link = document.createElement("a");
+            link.href = body.shortUrl;
+            link.textContent = body.shortUrl;
+            link.target = "_blank";
+            result.replaceChildren(link);
+        } else {
+            result.textContent = body.detail;
+        }
+    });
+</script>
+</body>
+</html>

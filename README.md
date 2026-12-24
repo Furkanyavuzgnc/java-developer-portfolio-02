@@ -75,6 +75,7 @@ and moves step by step from core Java to algorithms, concurrency, networking, se
 | 103 | [103-avl-tree-visualizer](103-avl-tree-visualizer/) | Draws AVL tree rotations step by step | Advanced | Balanced trees |
 | 104 | [104-custom-thread-pool](104-custom-thread-pool/) | A thread pool with a task queue and graceful shutdown | Advanced | wait/notify, thread lifecycle |
 | 105 | [105-sql-query-builder](105-sql-query-builder/) | Builds parameterized SQL with a fluent interface | Advanced | Builder pattern, SQL injection prevention |
+| 106 | [106-url-shortener-spring](106-url-shortener-spring/) | Shortens long links and counts clicks | Advanced | Spring Data, redirects, caching |
 <!-- projects-end -->
 
 ---
