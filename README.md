@@ -31,6 +31,7 @@ and moves step by step from core Java to algorithms, concurrency, networking, se
 | 059 | [059-text-adventure-game](059-text-adventure-game/) | A text adventure with rooms, items and commands | Easy | OOP, enums, command parsing |
 | 060 | [060-custom-linked-list](060-custom-linked-list/) | A doubly linked list written from scratch | Easy | Generics, Iterator |
 | 061 | [061-sorting-algorithm-benchmark](061-sorting-algorithm-benchmark/) | Races eight sorting algorithms on different kinds of data | Easy | Sorting, Big-O, measurement |
+| 062 | [062-shipping-cost-strategy](062-shipping-cost-strategy/) | Calculates shipping costs with interchangeable rules | Easy | Strategy pattern, BigDecimal |
 <!-- projects-end -->
 
 ---
