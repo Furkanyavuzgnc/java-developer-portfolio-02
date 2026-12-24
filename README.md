@@ -86,6 +86,7 @@ and moves step by step from core Java to algorithms, concurrency, networking, se
 | 114 | [114-text-diff-tool](114-text-diff-tool/) | Shows the difference of two texts in a git-like format | Advanced | Myers algorithm, dynamic programming |
 | 115 | [115-mandelbrot-explorer-javafx](115-mandelbrot-explorer-javafx/) | Renders the Mandelbrot set in parallel with zoom | Advanced | Canvas, parallel computing |
 | 116 | [116-flashcard-spaced-repetition](116-flashcard-spaced-repetition/) | Schedules flashcards along the forgetting curve | Advanced | JavaFX with SQLite, SM-2 |
+| 117 | [117-udp-service-discovery](117-udp-service-discovery/) | Lets services find each other on the network | Advanced | UDP multicast, heartbeats |
 <!-- projects-end -->
 
 ---
