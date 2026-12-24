@@ -42,6 +42,7 @@ and moves step by step from core Java to algorithms, concurrency, networking, se
 | 070 | [070-game-of-life-swing](070-game-of-life-swing/) | Animates Conway's Game of Life on an editable grid | Medium | Swing painting, Timer |
 | 071 | [071-duplicate-file-finder](071-duplicate-file-finder/) | Finds files with identical content by size and hash | Medium | NIO, SHA-256 |
 | 072 | [072-stock-ticker-observer](072-stock-ticker-observer/) | Notifies subscribers about price changes on a virtual exchange | Medium | Observer pattern |
+| 073 | [073-hospital-triage-heap](073-hospital-triage-heap/) | Orders patients with a hand-written priority queue | Medium | Binary heap |
 <!-- projects-end -->
 
 ---
