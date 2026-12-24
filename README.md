@@ -110,6 +110,7 @@ and moves step by step from core Java to algorithms, concurrency, networking, se
 | 138 | [138-property-based-testing-library](138-property-based-testing-library/) | Tests with random input and shrinks failures to the smallest example | Expert | Generators, shrinking |
 | 139 | [139-mini-orm-annotations](139-mini-orm-annotations/) | Maps classes to SQLite tables with annotations | Expert | ORM, metadata |
 | 140 | [140-blockchain-merkle-ledger](140-blockchain-merkle-ledger/) | An educational chain with mining and Merkle proofs | Expert | Hash chains, proof of work |
+| 141 | [141-chess-engine-swing](141-chess-engine-swing/) | Chess with full rules against the computer | Expert | Alpha-beta pruning |
 <!-- projects-end -->
 
 ---
