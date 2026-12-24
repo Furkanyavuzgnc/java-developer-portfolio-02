@@ -113,6 +113,7 @@ and moves step by step from core Java to algorithms, concurrency, networking, se
 | 141 | [141-chess-engine-swing](141-chess-engine-swing/) | Chess with full rules against the computer | Expert | Alpha-beta pruning |
 | 142 | [142-actor-model-library](142-actor-model-library/) | Message-passing actors with failure supervision | Expert | Actor model, supervision |
 | 143 | [143-spring-boot-live-auction](143-spring-boot-live-auction/) | An auction service with live bids | Expert | Optimistic locking, SSE |
+| 144 | [144-spreadsheet-formula-engine](144-spreadsheet-formula-engine/) | A mini spreadsheet with formulas and dependencies | Expert | Topological sorting, JTable |
 <!-- projects-end -->
 
 ---
