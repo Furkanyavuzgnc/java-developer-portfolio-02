@@ -87,6 +87,7 @@ and moves step by step from core Java to algorithms, concurrency, networking, se
 | 115 | [115-mandelbrot-explorer-javafx](115-mandelbrot-explorer-javafx/) | Renders the Mandelbrot set in parallel with zoom | Advanced | Canvas, parallel computing |
 | 116 | [116-flashcard-spaced-repetition](116-flashcard-spaced-repetition/) | Schedules flashcards along the forgetting curve | Advanced | JavaFX with SQLite, SM-2 |
 | 117 | [117-udp-service-discovery](117-udp-service-discovery/) | Lets services find each other on the network | Advanced | UDP multicast, heartbeats |
+| 118 | [118-event-bus-library](118-event-bus-library/) | Connects components through annotated event listeners | Advanced | Custom annotations, reflection |
 <!-- projects-end -->
 
 ---
