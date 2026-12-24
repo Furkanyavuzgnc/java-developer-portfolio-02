@@ -108,6 +108,7 @@ and moves step by step from core Java to algorithms, concurrency, networking, se
 | 136 | [136-genetic-algorithm-tsp](136-genetic-algorithm-tsp/) | Solves the traveling salesman problem by evolution and draws it live | Expert | Genetic algorithms |
 | 137 | [137-websocket-whiteboard](137-websocket-whiteboard/) | A shared drawing board between browsers | Expert | WebSocket protocol, NIO |
 | 138 | [138-property-based-testing-library](138-property-based-testing-library/) | Tests with random input and shrinks failures to the smallest example | Expert | Generators, shrinking |
+| 139 | [139-mini-orm-annotations](139-mini-orm-annotations/) | Maps classes to SQLite tables with annotations | Expert | ORM, metadata |
 <!-- projects-end -->
 
 ---
