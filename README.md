@@ -39,6 +39,7 @@ and moves step by step from core Java to algorithms, concurrency, networking, se
 | 067 | [067-expression-evaluator](067-expression-evaluator/) | Parses and evaluates math expressions with parentheses | Medium | Stacks, shunting-yard |
 | 068 | [068-vending-machine-state](068-vending-machine-state/) | A vending machine driven by payment, selection and change states | Medium | State pattern |
 | 069 | [069-hash-map-from-scratch](069-hash-map-from-scratch/) | A hash map with collision handling and resizing | Medium | Hashing, load factor |
+| 070 | [070-game-of-life-swing](070-game-of-life-swing/) | Animates Conway's Game of Life on an editable grid | Medium | Swing painting, Timer |
 <!-- projects-end -->
 
 ---
