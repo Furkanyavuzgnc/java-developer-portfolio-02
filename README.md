@@ -64,6 +64,7 @@ and moves step by step from core Java to algorithms, concurrency, networking, se
 | 092 | [092-totp-authenticator](092-totp-authenticator/) | Generates and verifies time-based one-time codes | Medium | HMAC, RFC 6238 |
 | 093 | [093-undo-redo-text-editor](093-undo-redo-text-editor/) | A text editor with unlimited undo and redo | Medium | Command pattern, Swing |
 | 094 | [094-subscription-billing-mockito](094-subscription-billing-mockito/) | Tests subscription renewal logic with a mocked payment service | Medium | Mockito, testable design |
+| 095 | [095-localhost-port-scanner](095-localhost-port-scanner/) | Scans open ports on the local machine only | Medium | Virtual threads, timeouts |
 <!-- projects-end -->
 
 ---
