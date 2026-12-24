@@ -89,6 +89,7 @@ and moves step by step from core Java to algorithms, concurrency, networking, se
 | 117 | [117-udp-service-discovery](117-udp-service-discovery/) | Lets services find each other on the network | Advanced | UDP multicast, heartbeats |
 | 118 | [118-event-bus-library](118-event-bus-library/) | Connects components through annotated event listeners | Advanced | Custom annotations, reflection |
 | 119 | [119-string-search-benchmark](119-string-search-benchmark/) | Compares KMP, Boyer-Moore and Rabin-Karp | Advanced | Text search algorithms |
+| 120 | [120-spring-boot-file-storage-api](120-spring-boot-file-storage-api/) | An API for uploading, downloading and versioning files | Advanced | Multipart, safe file paths |
 <!-- projects-end -->
 
 ---
