@@ -1,0 +1,30 @@
+# ☕ Java Developer Portfolio 02 – Projects 051 to 150
+
+This repository is the second part of my Java portfolio. It continues from the first
+50 projects in [java-developer-portfolio](https://github.com/Furkanyavuzgnc/java-developer-portfolio)
+and moves step by step from core Java to algorithms, concurrency, networking, security and Spring Boot.
+
+---
+
+## 🚀 How to Run
+
+- Every folder is an independent project with its own `README.md`.
+- Open the project folder (not the whole repository) in IntelliJ IDEA and use **JDK 25**.
+- Projects without a `pom.xml` are plain Java. If IntelliJ IDEA does not detect the sources,
+  right-click `src` and choose **Mark Directory as → Sources Root**.
+- Projects with a `pom.xml` are Maven projects. IntelliJ IDEA downloads the libraries automatically.
+
+---
+
+## 📂 Projects
+
+| No | Project | Description | Level | Topics |
+|---|---|---|---|---|
+<!-- projects-end -->
+
+---
+
+## 👨‍💻 Author
+
+Furkan Yavuz Genç  
+Computer Engineer Student

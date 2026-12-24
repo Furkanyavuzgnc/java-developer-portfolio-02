@@ -1,0 +1,13 @@
+# Build output
+out/
+target/
+*.class
+
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Local working files
+graphify-out/
+.graphifyignore
+PROGRESS.md
