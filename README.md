@@ -58,6 +58,7 @@ and moves step by step from core Java to algorithms, concurrency, networking, se
 | 086 | [086-minesweeper-swing](086-minesweeper-swing/) | Minesweeper with three difficulty levels | Medium | Flood fill, mouse events |
 | 087 | [087-access-log-analyzer](087-access-log-analyzer/) | Analyzes large web server logs without loading them into memory | Medium | Files.lines, regex |
 | 088 | [088-functional-validation-pipeline](088-functional-validation-pipeline/) | Validates records with composable rules and collects the errors | Medium | Function composition, Result type |
+| 089 | [089-maze-generator-solver](089-maze-generator-solver/) | Generates mazes and animates BFS, DFS and A* solutions | Medium | Graph traversal, A* |
 <!-- projects-end -->
 
 ---
