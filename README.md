@@ -53,6 +53,7 @@ and moves step by step from core Java to algorithms, concurrency, networking, se
 | 081 | [081-expense-approval-chain](081-expense-approval-chain/) | Routes expense requests to higher approvers by limit | Medium | Chain of Responsibility |
 | 082 | [082-memory-card-game-javafx](082-memory-card-game-javafx/) | An animated card matching game | Medium | JavaFX animation, properties |
 | 083 | [083-supermarket-queue-simulation](083-supermarket-queue-simulation/) | Measures how the number of checkouts affects waiting time | Medium | Discrete event simulation |
+| 084 | [084-lru-cache-library](084-lru-cache-library/) | An LRU cache with expiry and statistics | Medium | HashMap plus linked list, JUnit |
 <!-- projects-end -->
 
 ---
