@@ -109,6 +109,7 @@ and moves step by step from core Java to algorithms, concurrency, networking, se
 | 137 | [137-websocket-whiteboard](137-websocket-whiteboard/) | A shared drawing board between browsers | Expert | WebSocket protocol, NIO |
 | 138 | [138-property-based-testing-library](138-property-based-testing-library/) | Tests with random input and shrinks failures to the smallest example | Expert | Generators, shrinking |
 | 139 | [139-mini-orm-annotations](139-mini-orm-annotations/) | Maps classes to SQLite tables with annotations | Expert | ORM, metadata |
+| 140 | [140-blockchain-merkle-ledger](140-blockchain-merkle-ledger/) | An educational chain with mining and Merkle proofs | Expert | Hash chains, proof of work |
 <!-- projects-end -->
 
 ---
