@@ -1,0 +1,39 @@
+-- 200 g flour
+-- 2 eggs
++- 400 g flour
++- 4 eggs
+```
+
+## Features
+
+- Always finds the smallest number of changed lines (algorithm of Myers)
+- Unified format that can be used with `git apply` and `patch`
+- View with both files next to each other, where changed words are marked
+- Notices different line breaks and a missing line break at the end
+
+## How to Run
+
+Open this folder in IntelliJ IDEA with JDK 25 and run `TextDiffApp`.
+If the sources are not detected, right-click `src` → **Mark Directory as → Sources Root**.
+
+Or from a terminal:
+
+```
+javac -encoding UTF-8 -d out src/*.java
+java -cp out TextDiffApp
+```
+
+Without arguments an example is shown. Compare your own files with
+`java -cp out TextDiffApp [--side] [--context 3] <old file> <new file>`.
+
+## Limits
+
+The algorithm is fast when the files are similar. For two large and completely different files
+it needs much time and memory.
+
+## What I Learned
+
+- Seeing a text comparison as a way through a grid
+- Finding the way back with a saved history
+- The unified diff format
+- Using one generic algorithm for lines and for words

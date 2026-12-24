@@ -83,6 +83,7 @@ and moves step by step from core Java to algorithms, concurrency, networking, se
 | 111 | [111-tetris-swing](111-tetris-swing/) | Tetris with ghost piece and next piece preview | Advanced | Collision, rotation matrix |
 | 112 | [112-trip-price-aggregator](112-trip-price-aggregator/) | Collects prices from simulated providers concurrently | Advanced | CompletableFuture, timeouts |
 | 113 | [113-http-server-from-scratch](113-http-server-from-scratch/) | An HTTP/1.1 file server on raw sockets | Advanced | HTTP protocol, routing |
+| 114 | [114-text-diff-tool](114-text-diff-tool/) | Shows the difference of two texts in a git-like format | Advanced | Myers algorithm, dynamic programming |
 <!-- projects-end -->
 
 ---
