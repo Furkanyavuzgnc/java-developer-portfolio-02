@@ -62,6 +62,7 @@ and moves step by step from core Java to algorithms, concurrency, networking, se
 | 090 | [090-parking-garage-semaphore](090-parking-garage-semaphore/) | Simulates concurrent cars entering a garage with limited capacity | Medium | Semaphore, BlockingQueue |
 | 091 | [091-route-planner-dijkstra](091-route-planner-dijkstra/) | Finds the shortest and cheapest routes between cities | Medium | Weighted graphs, Dijkstra |
 | 092 | [092-totp-authenticator](092-totp-authenticator/) | Generates and verifies time-based one-time codes | Medium | HMAC, RFC 6238 |
+| 093 | [093-undo-redo-text-editor](093-undo-redo-text-editor/) | A text editor with unlimited undo and redo | Medium | Command pattern, Swing |
 <!-- projects-end -->
 
 ---
