@@ -24,6 +24,7 @@ and moves step by step from core Java to algorithms, concurrency, networking, se
 | 052 | [052-matrix-calculator](052-matrix-calculator/) | Adds, multiplies, transposes and inverts matrices and finds determinants | Easy | 2D arrays, recursion |
 | 053 | [053-prime-number-explorer](053-prime-number-explorer/) | Finds primes, prime factors and twin primes with the Sieve of Eratosthenes | Easy | Sieve algorithm, complexity |
 | 054 | [054-number-base-inspector](054-number-base-inspector/) | Converts between number bases and shows two's complement and IEEE 754 bits | Easy | Bit operations |
+| 055 | [055-calendar-printer](055-calendar-printer/) | Prints month and year calendars and calculates date differences and workdays | Easy | java.time |
 <!-- projects-end -->
 
 ---
