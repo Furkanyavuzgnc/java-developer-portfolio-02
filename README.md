@@ -56,6 +56,7 @@ and moves step by step from core Java to algorithms, concurrency, networking, se
 | 084 | [084-lru-cache-library](084-lru-cache-library/) | An LRU cache with expiry and statistics | Medium | HashMap plus linked list, JUnit |
 | 085 | [085-virtual-file-system](085-virtual-file-system/) | An in-memory file system with cd, mkdir and find | Medium | Composite pattern |
 | 086 | [086-minesweeper-swing](086-minesweeper-swing/) | Minesweeper with three difficulty levels | Medium | Flood fill, mouse events |
+| 087 | [087-access-log-analyzer](087-access-log-analyzer/) | Analyzes large web server logs without loading them into memory | Medium | Files.lines, regex |
 <!-- projects-end -->
 
 ---
