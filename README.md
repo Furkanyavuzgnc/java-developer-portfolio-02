@@ -85,6 +85,7 @@ and moves step by step from core Java to algorithms, concurrency, networking, se
 | 113 | [113-http-server-from-scratch](113-http-server-from-scratch/) | An HTTP/1.1 file server on raw sockets | Advanced | HTTP protocol, routing |
 | 114 | [114-text-diff-tool](114-text-diff-tool/) | Shows the difference of two texts in a git-like format | Advanced | Myers algorithm, dynamic programming |
 | 115 | [115-mandelbrot-explorer-javafx](115-mandelbrot-explorer-javafx/) | Renders the Mandelbrot set in parallel with zoom | Advanced | Canvas, parallel computing |
+| 116 | [116-flashcard-spaced-repetition](116-flashcard-spaced-repetition/) | Schedules flashcards along the forgetting curve | Advanced | JavaFX with SQLite, SM-2 |
 <!-- projects-end -->
 
 ---
