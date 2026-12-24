@@ -115,6 +115,7 @@ and moves step by step from core Java to algorithms, concurrency, networking, se
 | 143 | [143-spring-boot-live-auction](143-spring-boot-live-auction/) | An auction service with live bids | Expert | Optimistic locking, SSE |
 | 144 | [144-spreadsheet-formula-engine](144-spreadsheet-formula-engine/) | A mini spreadsheet with formulas and dependencies | Expert | Topological sorting, JTable |
 | 145 | [145-b-plus-tree-storage](145-b-plus-tree-storage/) | A page-based key-value store on disk | Expert | B+ tree, RandomAccessFile |
+| 146 | [146-reverse-proxy-load-balancer](146-reverse-proxy-load-balancer/) | Distributes requests to healthy servers | Expert | Load balancing, health checks |
 <!-- projects-end -->
 
 ---
