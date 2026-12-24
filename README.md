@@ -46,6 +46,7 @@ and moves step by step from core Java to algorithms, concurrency, networking, se
 | 074 | [074-expense-tracker-sqlite](074-expense-tracker-sqlite/) | Stores expenses and creates budgets and monthly reports | Medium | JDBC, SQLite, SQL grouping |
 | 075 | [075-dining-philosophers](075-dining-philosophers/) | Demonstrates deadlock and three solutions with dining philosophers | Medium | Locks, deadlock |
 | 076 | [076-snake-game-swing](076-snake-game-swing/) | A snake game with levels and a high score table | Medium | Game loop, key events |
+| 077 | [077-sales-analytics-collectors](077-sales-analytics-collectors/) | Builds multi-dimensional summary reports from sales data | Medium | Custom collectors, teeing |
 <!-- projects-end -->
 
 ---
