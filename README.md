@@ -90,6 +90,7 @@ and moves step by step from core Java to algorithms, concurrency, networking, se
 | 118 | [118-event-bus-library](118-event-bus-library/) | Connects components through annotated event listeners | Advanced | Custom annotations, reflection |
 | 119 | [119-string-search-benchmark](119-string-search-benchmark/) | Compares KMP, Boyer-Moore and Rabin-Karp | Advanced | Text search algorithms |
 | 120 | [120-spring-boot-file-storage-api](120-spring-boot-file-storage-api/) | An API for uploading, downloading and versioning files | Advanced | Multipart, safe file paths |
+| 121 | [121-bloom-filter-library](121-bloom-filter-library/) | Checks membership with little memory and measures the error rate | Advanced | Probabilistic data structures |
 <!-- projects-end -->
 
 ---
