@@ -76,6 +76,7 @@ and moves step by step from core Java to algorithms, concurrency, networking, se
 | 104 | [104-custom-thread-pool](104-custom-thread-pool/) | A thread pool with a task queue and graceful shutdown | Advanced | wait/notify, thread lifecycle |
 | 105 | [105-sql-query-builder](105-sql-query-builder/) | Builds parameterized SQL with a fluent interface | Advanced | Builder pattern, SQL injection prevention |
 | 106 | [106-url-shortener-spring](106-url-shortener-spring/) | Shortens long links and counts clicks | Advanced | Spring Data, redirects, caching |
+| 107 | [107-spell-checker-bk-tree](107-spell-checker-bk-tree/) | Finds misspelled words and suggests the closest ones | Advanced | Levenshtein, BK-tree |
 <!-- projects-end -->
 
 ---
