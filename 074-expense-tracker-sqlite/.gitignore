@@ -1,0 +1,2 @@
+# The personal database must not be committed.
+*.db
