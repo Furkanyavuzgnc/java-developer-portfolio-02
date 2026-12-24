@@ -61,6 +61,7 @@ and moves step by step from core Java to algorithms, concurrency, networking, se
 | 089 | [089-maze-generator-solver](089-maze-generator-solver/) | Generates mazes and animates BFS, DFS and A* solutions | Medium | Graph traversal, A* |
 | 090 | [090-parking-garage-semaphore](090-parking-garage-semaphore/) | Simulates concurrent cars entering a garage with limited capacity | Medium | Semaphore, BlockingQueue |
 | 091 | [091-route-planner-dijkstra](091-route-planner-dijkstra/) | Finds the shortest and cheapest routes between cities | Medium | Weighted graphs, Dijkstra |
+| 092 | [092-totp-authenticator](092-totp-authenticator/) | Generates and verifies time-based one-time codes | Medium | HMAC, RFC 6238 |
 <!-- projects-end -->
 
 ---
