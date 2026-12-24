@@ -45,6 +45,7 @@ and moves step by step from core Java to algorithms, concurrency, networking, se
 | 073 | [073-hospital-triage-heap](073-hospital-triage-heap/) | Orders patients with a hand-written priority queue | Medium | Binary heap |
 | 074 | [074-expense-tracker-sqlite](074-expense-tracker-sqlite/) | Stores expenses and creates budgets and monthly reports | Medium | JDBC, SQLite, SQL grouping |
 | 075 | [075-dining-philosophers](075-dining-philosophers/) | Demonstrates deadlock and three solutions with dining philosophers | Medium | Locks, deadlock |
+| 076 | [076-snake-game-swing](076-snake-game-swing/) | A snake game with levels and a high score table | Medium | Game loop, key events |
 <!-- projects-end -->
 
 ---
