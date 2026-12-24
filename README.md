@@ -66,6 +66,7 @@ and moves step by step from core Java to algorithms, concurrency, networking, se
 | 094 | [094-subscription-billing-mockito](094-subscription-billing-mockito/) | Tests subscription renewal logic with a mocked payment service | Medium | Mockito, testable design |
 | 095 | [095-localhost-port-scanner](095-localhost-port-scanner/) | Scans open ports on the local machine only | Medium | Virtual threads, timeouts |
 | 096 | [096-directory-sync-tool](096-directory-sync-tool/) | Compares two folders and syncs one way with a preview | Medium | FileVisitor, diffing |
+| 097 | [097-music-catalog-dao](097-music-catalog-dao/) | Stores artists, albums and tracks in related tables | Medium | DAO pattern, JOIN, foreign keys |
 <!-- projects-end -->
 
 ---
