@@ -1,0 +1,22 @@
+# Measures the speed of the virtual machine.
+
+fn fibonacci(n) {
+    if n < 2 {
+        return n;
+    }
+    return fibonacci(n - 1) + fibonacci(n - 2);
+}
+
+let start = clock();
+print("fibonacci(30) =", fibonacci(30));
+print("time:", floor(clock() - start), "ms");
+
+start = clock();
+let sum = 0;
+let i = 0;
+while i < 5000000 {
+    sum = sum + i % 7;
+    i = i + 1;
+}
+print("sum =", sum);
+print("time:", floor(clock() - start), "ms");

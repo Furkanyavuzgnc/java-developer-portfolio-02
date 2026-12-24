@@ -1,0 +1,64 @@
+# A tour through the language Lumi
+
+let name = "Lumi";
+print("Hello from", name);
+
+# Functions are values.
+fn map(list, f) {
+    let result = [];
+    for item in list {
+        push(result, f(item));
+    }
+    return result;
+}
+
+print(map(range(1, 6), fn(x) { return x * x }));
+
+# An inner function remembers the variables around it.
+fn counter(step) {
+    let count = 0;
+    return fn() {
+        count = count + step;
+        return count;
+    };
+}
+
+let a = counter(1);
+let b = counter(10);
+a();
+b();
+print("counters:", a(), b());
+
+fn quicksort(list) {
+    if len(list) < 2 {
+        return list;
+    }
+    let pivot = list[0];
+    let small = [];
+    let large = [];
+    for i in range(1, len(list)) {
+        if list[i] < pivot {
+            push(small, list[i]);
+        } else {
+            push(large, list[i]);
+        }
+    }
+    let result = quicksort(small);
+    push(result, pivot);
+    for item in quicksort(large) {
+        push(result, item);
+    }
+    return result;
+}
+
+print(quicksort([5, 3, 9, 1, 7, 3]));
+
+for i in range(1, 16) {
+    if i % 15 == 0 {
+        print("FizzBuzz");
+    } else if i % 5 == 0 {
+        print("Buzz");
+    } else if i % 3 == 0 {
+        print("Fizz");
+    }
+}

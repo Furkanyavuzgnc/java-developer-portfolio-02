@@ -118,6 +118,7 @@ and moves step by step from core Java to algorithms, concurrency, networking, se
 | 146 | [146-reverse-proxy-load-balancer](146-reverse-proxy-load-balancer/) | Distributes requests to healthy servers | Expert | Load balancing, health checks |
 | 147 | [147-redis-protocol-server](147-redis-protocol-server/) | A small server that speaks the Redis protocol | Expert | RESP, NIO Selector, persistence |
 | 148 | [148-spring-boot-circuit-breaker](148-spring-boot-circuit-breaker/) | Keeps one service running when the other one fails | Expert | Microservices, resilience patterns |
+| 149 | [149-bytecode-language-vm](149-bytecode-language-vm/) | A compiler and virtual machine for a small language | Expert | Compilers, stack machines |
 <!-- projects-end -->
 
 ---
