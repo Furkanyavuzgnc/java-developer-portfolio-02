@@ -52,6 +52,7 @@ and moves step by step from core Java to algorithms, concurrency, networking, se
 | 080 | [080-ini-config-parser](080-ini-config-parser/) | Reads INI files and binds them to typed classes | Medium | Parsing, reflection basics |
 | 081 | [081-expense-approval-chain](081-expense-approval-chain/) | Routes expense requests to higher approvers by limit | Medium | Chain of Responsibility |
 | 082 | [082-memory-card-game-javafx](082-memory-card-game-javafx/) | An animated card matching game | Medium | JavaFX animation, properties |
+| 083 | [083-supermarket-queue-simulation](083-supermarket-queue-simulation/) | Measures how the number of checkouts affects waiting time | Medium | Discrete event simulation |
 <!-- projects-end -->
 
 ---
