@@ -100,6 +100,7 @@ and moves step by step from core Java to algorithms, concurrency, networking, se
 | 128 | [128-mini-test-framework](128-mini-test-framework/) | A small test framework with its own @Test annotation | Advanced | Reflection, how JUnit works |
 | 129 | [129-kanban-board-javafx](129-kanban-board-javafx/) | A persistent kanban board with drag and drop | Advanced | MVVM, drag and drop |
 | 130 | [130-spring-boot-jwt-notes-api](130-spring-boot-jwt-notes-api/) | A notes API where users can only reach their own notes | Advanced | Spring Security, JWT |
+| 131 | [131-concurrent-skip-list](131-concurrent-skip-list/) | A sorted set that is safe for many threads | Expert | Skip list, fine-grained locking |
 <!-- projects-end -->
 
 ---
