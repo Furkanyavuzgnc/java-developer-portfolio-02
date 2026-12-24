@@ -69,6 +69,7 @@ and moves step by step from core Java to algorithms, concurrency, networking, se
 | 097 | [097-music-catalog-dao](097-music-catalog-dao/) | Stores artists, albums and tracks in related tables | Medium | DAO pattern, JOIN, foreign keys |
 | 098 | [098-game-2048-javafx](098-game-2048-javafx/) | The 2048 game with sliding animations | Medium | Separating game logic and UI |
 | 099 | [099-elevator-simulator](099-elevator-simulator/) | Simulates several elevators sharing calls | Medium | Scheduling algorithms |
+| 100 | [100-spring-boot-task-api](100-spring-boot-task-api/) | A task API with validation and error handling | Medium | Spring Boot, REST, JPA |
 <!-- projects-end -->
 
 ---
