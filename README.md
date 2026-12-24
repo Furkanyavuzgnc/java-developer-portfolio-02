@@ -79,6 +79,7 @@ and moves step by step from core Java to algorithms, concurrency, networking, se
 | 107 | [107-spell-checker-bk-tree](107-spell-checker-bk-tree/) | Finds misspelled words and suggests the closest ones | Advanced | Levenshtein, BK-tree |
 | 108 | [108-cpu-scheduling-simulator](108-cpu-scheduling-simulator/) | Compares FCFS, SJF and Round Robin with Gantt charts | Advanced | Operating system scheduling |
 | 109 | [109-image-steganography](109-image-steganography/) | Hides messages in image pixels and reads them back | Advanced | BufferedImage, LSB |
+| 110 | [110-json-parser-from-scratch](110-json-parser-from-scratch/) | Parses and formats JSON without a library | Advanced | Lexer, recursive descent |
 <!-- projects-end -->
 
 ---

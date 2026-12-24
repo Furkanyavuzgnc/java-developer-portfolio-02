@@ -1,0 +1,11 @@
+{
+  "name": "Sample Library",
+  "open": true,
+  "rating": 4.75,
+  "address": null,
+  "books": [
+    {"title": "Old Maps", "pages": 212, "tags": ["history", "travel"]},
+    {"title": "Pocket Birds", "pages": 96, "tags": []}
+  ],
+  "symbols": "Quote \" backslash \\ line\nbreak \u00fc \ud83d\ude00"
+}
