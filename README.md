@@ -54,6 +54,7 @@ and moves step by step from core Java to algorithms, concurrency, networking, se
 | 082 | [082-memory-card-game-javafx](082-memory-card-game-javafx/) | An animated card matching game | Medium | JavaFX animation, properties |
 | 083 | [083-supermarket-queue-simulation](083-supermarket-queue-simulation/) | Measures how the number of checkouts affects waiting time | Medium | Discrete event simulation |
 | 084 | [084-lru-cache-library](084-lru-cache-library/) | An LRU cache with expiry and statistics | Medium | HashMap plus linked list, JUnit |
+| 085 | [085-virtual-file-system](085-virtual-file-system/) | An in-memory file system with cd, mkdir and find | Medium | Composite pattern |
 <!-- projects-end -->
 
 ---
