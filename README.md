@@ -36,6 +36,7 @@ and moves step by step from core Java to algorithms, concurrency, networking, se
 | 064 | [064-tic-tac-toe-minimax](064-tic-tac-toe-minimax/) | Tic-tac-toe against an unbeatable computer | Easy | Minimax, recursion |
 | 065 | [065-tdd-string-toolkit](065-tdd-string-toolkit/) | A small string library developed test first | Easy | JUnit, TDD, parameterized tests |
 | 066 | [066-dice-probability-simulator](066-dice-probability-simulator/) | Estimates dice probabilities by simulation and compares them with theory | Easy | Monte Carlo, histograms |
+| 067 | [067-expression-evaluator](067-expression-evaluator/) | Parses and evaluates math expressions with parentheses | Medium | Stacks, shunting-yard |
 <!-- projects-end -->
 
 ---
