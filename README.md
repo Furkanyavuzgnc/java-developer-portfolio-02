@@ -81,6 +81,7 @@ and moves step by step from core Java to algorithms, concurrency, networking, se
 | 109 | [109-image-steganography](109-image-steganography/) | Hides messages in image pixels and reads them back | Advanced | BufferedImage, LSB |
 | 110 | [110-json-parser-from-scratch](110-json-parser-from-scratch/) | Parses and formats JSON without a library | Advanced | Lexer, recursive descent |
 | 111 | [111-tetris-swing](111-tetris-swing/) | Tetris with ghost piece and next piece preview | Advanced | Collision, rotation matrix |
+| 112 | [112-trip-price-aggregator](112-trip-price-aggregator/) | Collects prices from simulated providers concurrently | Advanced | CompletableFuture, timeouts |
 <!-- projects-end -->
 
 ---
