@@ -95,6 +95,7 @@ and moves step by step from core Java to algorithms, concurrency, networking, se
 | 123 | [123-digital-signature-tool](123-digital-signature-tool/) | Signs and verifies files with Ed25519 | Advanced | Public key cryptography |
 | 124 | [124-ticket-booking-transactions](124-ticket-booking-transactions/) | Prevents selling a seat twice with transactions | Advanced | Transactions, rollback, race conditions |
 | 125 | [125-boids-flocking-simulation](125-boids-flocking-simulation/) | Animates flocking birds with adjustable rules | Advanced | Vectors, spatial grid |
+| 126 | [126-fork-join-image-filter](126-fork-join-image-filter/) | Applies blur and edge detection filters in parallel | Advanced | ForkJoinPool, convolution |
 <!-- projects-end -->
 
 ---
