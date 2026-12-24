@@ -119,6 +119,7 @@ and moves step by step from core Java to algorithms, concurrency, networking, se
 | 147 | [147-redis-protocol-server](147-redis-protocol-server/) | A small server that speaks the Redis protocol | Expert | RESP, NIO Selector, persistence |
 | 148 | [148-spring-boot-circuit-breaker](148-spring-boot-circuit-breaker/) | Keeps one service running when the other one fails | Expert | Microservices, resilience patterns |
 | 149 | [149-bytecode-language-vm](149-bytecode-language-vm/) | A compiler and virtual machine for a small language | Expert | Compilers, stack machines |
+| 150 | [150-raft-consensus-simulator](150-raft-consensus-simulator/) | Simulates leader election and log replication between servers | Expert | Distributed systems, Raft |
 <!-- projects-end -->
 
 ---
