@@ -78,6 +78,7 @@ and moves step by step from core Java to algorithms, concurrency, networking, se
 | 106 | [106-url-shortener-spring](106-url-shortener-spring/) | Shortens long links and counts clicks | Advanced | Spring Data, redirects, caching |
 | 107 | [107-spell-checker-bk-tree](107-spell-checker-bk-tree/) | Finds misspelled words and suggests the closest ones | Advanced | Levenshtein, BK-tree |
 | 108 | [108-cpu-scheduling-simulator](108-cpu-scheduling-simulator/) | Compares FCFS, SJF and Round Robin with Gantt charts | Advanced | Operating system scheduling |
+| 109 | [109-image-steganography](109-image-steganography/) | Hides messages in image pixels and reads them back | Advanced | BufferedImage, LSB |
 <!-- projects-end -->
 
 ---
