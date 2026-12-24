@@ -1,0 +1,1 @@
+Folders without an index.html show a list of their files.
