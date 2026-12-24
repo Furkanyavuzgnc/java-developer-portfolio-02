@@ -27,6 +27,7 @@ and moves step by step from core Java to algorithms, concurrency, networking, se
 | 055 | [055-calendar-printer](055-calendar-printer/) | Prints month and year calendars and calculates date differences and workdays | Easy | java.time |
 | 056 | [056-classic-cipher-toolkit](056-classic-cipher-toolkit/) | Encrypts with Caesar, Vigenere and Atbash and breaks Caesar by frequency analysis | Easy | String processing, interfaces |
 | 057 | [057-sealed-shape-geometry](057-sealed-shape-geometry/) | Calculates areas and perimeters of shapes with modern Java types | Easy | Sealed interfaces, records, pattern matching |
+| 058 | [058-recipe-stream-explorer](058-recipe-stream-explorer/) | Queries a recipe collection by time, ingredient and calories | Easy | Stream and lambda basics |
 <!-- projects-end -->
 
 ---
