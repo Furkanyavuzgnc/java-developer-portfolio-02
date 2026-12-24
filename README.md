@@ -65,6 +65,7 @@ and moves step by step from core Java to algorithms, concurrency, networking, se
 | 093 | [093-undo-redo-text-editor](093-undo-redo-text-editor/) | A text editor with unlimited undo and redo | Medium | Command pattern, Swing |
 | 094 | [094-subscription-billing-mockito](094-subscription-billing-mockito/) | Tests subscription renewal logic with a mocked payment service | Medium | Mockito, testable design |
 | 095 | [095-localhost-port-scanner](095-localhost-port-scanner/) | Scans open ports on the local machine only | Medium | Virtual threads, timeouts |
+| 096 | [096-directory-sync-tool](096-directory-sync-tool/) | Compares two folders and syncs one way with a preview | Medium | FileVisitor, diffing |
 <!-- projects-end -->
 
 ---
