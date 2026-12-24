@@ -60,6 +60,7 @@ and moves step by step from core Java to algorithms, concurrency, networking, se
 | 088 | [088-functional-validation-pipeline](088-functional-validation-pipeline/) | Validates records with composable rules and collects the errors | Medium | Function composition, Result type |
 | 089 | [089-maze-generator-solver](089-maze-generator-solver/) | Generates mazes and animates BFS, DFS and A* solutions | Medium | Graph traversal, A* |
 | 090 | [090-parking-garage-semaphore](090-parking-garage-semaphore/) | Simulates concurrent cars entering a garage with limited capacity | Medium | Semaphore, BlockingQueue |
+| 091 | [091-route-planner-dijkstra](091-route-planner-dijkstra/) | Finds the shortest and cheapest routes between cities | Medium | Weighted graphs, Dijkstra |
 <!-- projects-end -->
 
 ---
