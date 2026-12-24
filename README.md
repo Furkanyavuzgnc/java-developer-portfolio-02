@@ -49,6 +49,7 @@ and moves step by step from core Java to algorithms, concurrency, networking, se
 | 077 | [077-sales-analytics-collectors](077-sales-analytics-collectors/) | Builds multi-dimensional summary reports from sales data | Medium | Custom collectors, teeing |
 | 078 | [078-tcp-chat-room](078-tcp-chat-room/) | A multi-user chat room with nicknames and private messages | Medium | Sockets, virtual threads |
 | 079 | [079-trie-autocomplete](079-trie-autocomplete/) | Suggests words by frequency while typing | Medium | Trie |
+| 080 | [080-ini-config-parser](080-ini-config-parser/) | Reads INI files and binds them to typed classes | Medium | Parsing, reflection basics |
 <!-- projects-end -->
 
 ---
