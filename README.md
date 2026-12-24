@@ -30,6 +30,7 @@ and moves step by step from core Java to algorithms, concurrency, networking, se
 | 058 | [058-recipe-stream-explorer](058-recipe-stream-explorer/) | Queries a recipe collection by time, ingredient and calories | Easy | Stream and lambda basics |
 | 059 | [059-text-adventure-game](059-text-adventure-game/) | A text adventure with rooms, items and commands | Easy | OOP, enums, command parsing |
 | 060 | [060-custom-linked-list](060-custom-linked-list/) | A doubly linked list written from scratch | Easy | Generics, Iterator |
+| 061 | [061-sorting-algorithm-benchmark](061-sorting-algorithm-benchmark/) | Races eight sorting algorithms on different kinds of data | Easy | Sorting, Big-O, measurement |
 <!-- projects-end -->
 
 ---
