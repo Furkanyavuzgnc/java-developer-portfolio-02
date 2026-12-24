@@ -22,6 +22,7 @@ and moves step by step from core Java to algorithms, concurrency, networking, se
 |---|---|---|---|---|
 | 051 | [051-roman-numeral-converter](051-roman-numeral-converter/) | Converts Roman numerals to numbers and back with strict validation | Easy | Maps, greedy algorithm, validation |
 | 052 | [052-matrix-calculator](052-matrix-calculator/) | Adds, multiplies, transposes and inverts matrices and finds determinants | Easy | 2D arrays, recursion |
+| 053 | [053-prime-number-explorer](053-prime-number-explorer/) | Finds primes, prime factors and twin primes with the Sieve of Eratosthenes | Easy | Sieve algorithm, complexity |
 <!-- projects-end -->
 
 ---
