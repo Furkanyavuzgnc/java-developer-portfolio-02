@@ -103,6 +103,7 @@ and moves step by step from core Java to algorithms, concurrency, networking, se
 | 131 | [131-concurrent-skip-list](131-concurrent-skip-list/) | A sorted set that is safe for many threads | Expert | Skip list, fine-grained locking |
 | 132 | [132-regex-engine-nfa](132-regex-engine-nfa/) | Compiles and runs regular expressions from scratch | Expert | Thompson NFA, automata |
 | 133 | [133-database-connection-pool](133-database-connection-pool/) | Lends connections and detects leaks | Expert | Dynamic proxies, resource management |
+| 134 | [134-sudoku-dancing-links](134-sudoku-dancing-links/) | Solves Sudoku and generates puzzles with one solution | Expert | Exact cover, Algorithm X |
 <!-- projects-end -->
 
 ---
