@@ -112,6 +112,7 @@ and moves step by step from core Java to algorithms, concurrency, networking, se
 | 140 | [140-blockchain-merkle-ledger](140-blockchain-merkle-ledger/) | An educational chain with mining and Merkle proofs | Expert | Hash chains, proof of work |
 | 141 | [141-chess-engine-swing](141-chess-engine-swing/) | Chess with full rules against the computer | Expert | Alpha-beta pruning |
 | 142 | [142-actor-model-library](142-actor-model-library/) | Message-passing actors with failure supervision | Expert | Actor model, supervision |
+| 143 | [143-spring-boot-live-auction](143-spring-boot-live-auction/) | An auction service with live bids | Expert | Optimistic locking, SSE |
 <!-- projects-end -->
 
 ---

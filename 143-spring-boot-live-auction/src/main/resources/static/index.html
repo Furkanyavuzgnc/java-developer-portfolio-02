@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Live Auction</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <h1>Live Auction</h1>
+    <label>Your name <input id="name" maxlength="30" placeholder="ann"></label>
+    <span id="connection" role="status">Connecting...</span>
+</header>
+<p id="message" role="alert"></p>
+<main id="auctions"></main>
+<template id="card">
+    <article>
+        <h2></h2>
+        <p class="price"></p>
+        <p class="leader"></p>
+        <p class="time"></p>
+        <form>
+            <input type="number" required aria-label="Your bid">
+            <button>Bid</button>
+        </form>
+    </article>
+</template>
+<script src="app.js"></script>
+</body>
+</html>
