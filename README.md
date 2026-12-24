@@ -104,6 +104,7 @@ and moves step by step from core Java to algorithms, concurrency, networking, se
 | 132 | [132-regex-engine-nfa](132-regex-engine-nfa/) | Compiles and runs regular expressions from scratch | Expert | Thompson NFA, automata |
 | 133 | [133-database-connection-pool](133-database-connection-pool/) | Lends connections and detects leaks | Expert | Dynamic proxies, resource management |
 | 134 | [134-sudoku-dancing-links](134-sudoku-dancing-links/) | Solves Sudoku and generates puzzles with one solution | Expert | Exact cover, Algorithm X |
+| 135 | [135-mini-dependency-injection](135-mini-dependency-injection/) | A small Spring-like DI container | Expert | IoC, cycle detection |
 <!-- projects-end -->
 
 ---
