@@ -93,6 +93,7 @@ and moves step by step from core Java to algorithms, concurrency, networking, se
 | 121 | [121-bloom-filter-library](121-bloom-filter-library/) | Checks membership with little memory and measures the error rate | Advanced | Probabilistic data structures |
 | 122 | [122-external-merge-sort](122-external-merge-sort/) | Sorts files that do not fit into memory | Advanced | K-way merge, buffered I/O |
 | 123 | [123-digital-signature-tool](123-digital-signature-tool/) | Signs and verifies files with Ed25519 | Advanced | Public key cryptography |
+| 124 | [124-ticket-booking-transactions](124-ticket-booking-transactions/) | Prevents selling a seat twice with transactions | Advanced | Transactions, rollback, race conditions |
 <!-- projects-end -->
 
 ---
