@@ -35,6 +35,7 @@ and moves step by step from core Java to algorithms, concurrency, networking, se
 | 063 | [063-hex-dump-viewer](063-hex-dump-viewer/) | Shows files as hex and ASCII and detects the type by signature | Easy | Byte streams, binary files |
 | 064 | [064-tic-tac-toe-minimax](064-tic-tac-toe-minimax/) | Tic-tac-toe against an unbeatable computer | Easy | Minimax, recursion |
 | 065 | [065-tdd-string-toolkit](065-tdd-string-toolkit/) | A small string library developed test first | Easy | JUnit, TDD, parameterized tests |
+| 066 | [066-dice-probability-simulator](066-dice-probability-simulator/) | Estimates dice probabilities by simulation and compares them with theory | Easy | Monte Carlo, histograms |
 <!-- projects-end -->
 
 ---
