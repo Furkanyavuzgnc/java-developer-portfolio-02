@@ -98,6 +98,7 @@ and moves step by step from core Java to algorithms, concurrency, networking, se
 | 126 | [126-fork-join-image-filter](126-fork-join-image-filter/) | Applies blur and edge detection filters in parallel | Advanced | ForkJoinPool, convolution |
 | 127 | [127-markdown-to-html-converter](127-markdown-to-html-converter/) | Converts Markdown files to safe HTML | Advanced | Text parsing, HTML escaping |
 | 128 | [128-mini-test-framework](128-mini-test-framework/) | A small test framework with its own @Test annotation | Advanced | Reflection, how JUnit works |
+| 129 | [129-kanban-board-javafx](129-kanban-board-javafx/) | A persistent kanban board with drag and drop | Advanced | MVVM, drag and drop |
 <!-- projects-end -->
 
 ---
